@@ -1,1 +1,1 @@
-uthor- Aditya Ganeshkar
+Author- Aditya Ganeshkar
